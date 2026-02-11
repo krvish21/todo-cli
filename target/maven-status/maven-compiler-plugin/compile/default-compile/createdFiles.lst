@@ -1,1 +1,10 @@
+com\todo\TodoRepository.class
+com\todo\DeleteCommand.class
+com\todo\AddCommand.class
+com\todo\TodoService.class
+com\todo\CustomDate.class
+com\todo\Todo.class
+com\todo\ListCommand.class
+com\todo\ConsoleColor.class
 com\todo\Main.class
+com\todo\MarkCompletedCommand.class
